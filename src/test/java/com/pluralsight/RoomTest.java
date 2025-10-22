@@ -9,13 +9,11 @@ class RoomTest {
     public void checkIn_RoomIsAvailable_WillBeOccupiedAndDirty(){
         //Arrange
         Room room1 = new Room(2,150);
-        boolean isDirty = true;
-        boolean isOccupied = true;
         //Act
         room1.checkIn();
         //Assert
-        assertEquals(isDirty, room1.isDirty());
-        assertEquals(isOccupied, room1.isOccupied());
+        assertTrue(room1.isDirty());
+        assertTrue(room1.isOccupied());
     }
     @Test
     public void checkIn_RoomWasOccupied_WillBeNotOccupiedAndDirty(){
