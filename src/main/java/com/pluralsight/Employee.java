@@ -104,4 +104,12 @@ public class Employee {
             return 0;
         }
     }
+
+    public double getStartTime() {
+        return startTime;
+    }
+
+    public void setStartTime(double startTime) {
+        this.startTime = startTime;
+    }
 }
